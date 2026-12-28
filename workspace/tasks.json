@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Fix Redis connection timeout",
+    "priority": "high",
+    "status": "open",
+    "notes": "Add startup retry loop and verify readiness probe on port 6379."
+  },
+  {
+    "id": 2,
+    "title": "Document 60 req/min rate limit",
+    "priority": "medium",
+    "status": "open",
+    "notes": "Update README with HTTP 429 retry-after behavior."
+  },
+  {
+    "id": 3,
+    "title": "Upgrade logging format to JSON",
+    "priority": "low",
+    "status": "done",
+    "notes": "Completed in v1.4.1 release."
+  }
+]

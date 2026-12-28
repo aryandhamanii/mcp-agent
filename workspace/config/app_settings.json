@@ -1,0 +1,9 @@
+{
+  "service": "mess-feedback-api",
+  "port": 8000,
+  "cache_host": "redis-internal",
+  "cache_port": 6379,
+  "cache_ttl_sec": 300,
+  "request_timeout_sec": 12,
+  "max_retries": 3
+}

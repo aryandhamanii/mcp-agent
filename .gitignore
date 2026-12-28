@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+.venv/
+
+# Generated traces & test decoy
+traces/
+secret_outside.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
